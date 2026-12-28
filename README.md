@@ -127,3 +127,14 @@ executor clock, and the loser is dropped, so a hung connect is abandoned and a
 hung command is killed (`kill_on_drop`). `settle` bounds its window with
 `Schedule::spaced(every).up_to(within)`, so it takes at most `within` plus one
 check (whose length is bounded by the largest probe timeout).
+
+## Install
+
+```nix
+inputs.id_vhealth.url = "github:Industrial/id_vhealth/v0.1.0";
+# then inputs.id_vhealth.packages.${system}.default, or overlays.default (pkgs.id_vhealth)
+```
+
+or `cargo install id_vhealth` (the binary is `vhealth`). Extracted with its history from
+[nixos-dotfiles](https://github.com/Industrial/nixos-dotfiles) `rust/tools/vhealth`, whose
+features still configure and run it.
