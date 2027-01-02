@@ -1,6 +1,6 @@
 [package]
 name = "id_vhealth"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2024"
 authors = ["Industrial <tom.wieland@gmail.com>"]
 description = "Service health probes (TCP, HTTP, unix socket, command, file freshness) run concurrently with timeouts, as a CLI, a library and a node_exporter textfile daemon"
